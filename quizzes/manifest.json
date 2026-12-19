@@ -29,6 +29,22 @@
       "date": "2026-11-28",
       "label": "Saturday edition",
       "file": "2026-11-28.json"
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Saturday edition",
+      "file": "2026-12-05.json"
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Saturday edition",
+      "file": "2026-12-12.json"
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Saturday edition",
+      "file": "2026-12-19.json"
     }
   ]
 }
+

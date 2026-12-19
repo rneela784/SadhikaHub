@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "category": "India",
+      "question": "The Sun Temple at Konark is designed to look like the chariot of which deity?",
+      "options": [
+        "Surya",
+        "Shiva",
+        "Ganesha",
+        "Vishnu"
+      ],
+      "answer": "Surya",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "What is the name of the Indian naval academy located in Kerala?",
+      "options": [
+        "INS Shivaji",
+        "Indian Naval Academy",
+        "National Defence Academy",
+        "Air Force Academy"
+      ],
+      "answer": "Indian Naval Academy",
+      "difficulty": "hard",
+      "hint": "It is at Ezhimala, near Kannur."
+    },
+    {
+      "category": "India",
+      "question": "Which Indian mathematician is famous for work on number theory and infinite series?",
+      "options": [
+        "Srinivasa Ramanujan",
+        "C. V. Raman",
+        "A. P. J. Abdul Kalam",
+        "M. S. Swaminathan"
+      ],
+      "answer": "Srinivasa Ramanujan",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which state is the famous Kaziranga National Park in?",
+      "options": [
+        "Assam",
+        "Rajasthan",
+        "Goa",
+        "Haryana"
+      ],
+      "answer": "Assam",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "India's Parliament has the Lok Sabha and which other house?",
+      "options": [
+        "Rajya Sabha",
+        "Gram Sabha",
+        "Vidhan Sabha",
+        "Panchayat Sabha"
+      ],
+      "answer": "Rajya Sabha",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian athlete won the first individual Olympic gold medal for India?",
+      "options": [
+        "Abhinav Bindra",
+        "Neeraj Chopra",
+        "Milkha Singh",
+        "Leander Paes"
+      ],
+      "answer": "Abhinav Bindra",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which festival in Kerala is known for its flower carpets called pookalam?",
+      "options": [
+        "Onam",
+        "Pongal",
+        "Lohri",
+        "Baisakhi"
+      ],
+      "answer": "Onam",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Who directed the Telugu film RRR?",
+      "options": [
+        "S. S. Rajamouli",
+        "Sukumar",
+        "Mani Ratnam",
+        "Rajkumar Hirani"
+      ],
+      "answer": "S. S. Rajamouli",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "The Golden Temple, one of Sikhism's most important places of worship, is in which city?",
+      "options": [
+        "Amritsar",
+        "Jaipur",
+        "Mysuru",
+        "Pune"
+      ],
+      "answer": "Amritsar",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which part of the Indian Constitution lists citizens' fundamental rights?",
+      "options": [
+        "Part III",
+        "Part I",
+        "Part V",
+        "Part IX"
+      ],
+      "answer": "Part III",
+      "difficulty": "hard",
+      "hint": "The part number is between the sections on the Union and Directive Principles."
+    },
+    {
+      "category": "India",
+      "question": "Which river is often called the Dakshin Ganga, or Ganga of the South?",
+      "options": [
+        "Godavari",
+        "Narmada",
+        "Beas",
+        "Teesta"
+      ],
+      "answer": "Godavari",
+      "difficulty": "hard",
+      "hint": "It is the longest river that flows entirely within India."
+    },
+    {
+      "category": "India",
+      "question": "Which Indian space telescope, launched in 2015, studies distant stars and galaxies?",
+      "options": [
+        "Astrosat",
+        "Mangalyaan",
+        "Chandrayaan-2",
+        "Aditya-L1"
+      ],
+      "answer": "Astrosat",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which animal appears on the emblem of India, adapted from the Lion Capital at Sarnath?",
+      "options": [
+        "Four lions",
+        "Tiger",
+        "Elephant",
+        "Peacock"
+      ],
+      "answer": "Four lions",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "Which country has the ancient rock-cut city of Petra?",
+      "options": [
+        "Jordan",
+        "Iraq",
+        "Kuwait",
+        "Bahrain"
+      ],
+      "answer": "Jordan",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "What is the capital city of Saudi Arabia?",
+      "options": [
+        "Riyadh",
+        "Jeddah",
+        "Mecca",
+        "Medina"
+      ],
+      "answer": "Riyadh",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "The ancient city of Persepolis is located in which modern country?",
+      "options": [
+        "Iran",
+        "Oman",
+        "Lebanon",
+        "Yemen"
+      ],
+      "answer": "Iran",
+      "difficulty": "hard",
+      "hint": "It was a ceremonial capital of the ancient Persian Empire."
+    },
+    {
+      "category": "Global",
+      "question": "What is the smallest independent country in the world by area?",
+      "options": [
+        "Vatican City",
+        "Monaco",
+        "Malta",
+        "Singapore"
+      ],
+      "answer": "Vatican City",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which gas do plants take in from the air during photosynthesis?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": "Carbon dioxide",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which ocean lies between Africa and Australia?",
+      "options": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Southern Ocean"
+      ],
+      "answer": "Indian Ocean",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which city is the capital of Mongolia?",
+      "options": [
+        "Ulaanbaatar",
+        "Kathmandu",
+        "Hanoi",
+        "Tashkent"
+      ],
+      "answer": "Ulaanbaatar",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Physics: Physics: A 2 kg toy cart is pushed with a force of 6 newtons. Using force = mass × acceleration, what is its acceleration?",
+      "options": [
+        "3 m/s²",
+        "4 m/s²",
+        "8 m/s²",
+        "12 m/s²"
+      ],
+      "answer": "3 m/s²",
+      "difficulty": "medium",
+      "hint": "Rearrange the formula: divide force by mass."
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Chemistry: Chemistry: Which method can separate clean water from salty water by evaporating and then cooling the vapour?",
+      "options": [
+        "Distillation",
+        "Sieving",
+        "Magnetic separation",
+        "Hand sorting"
+      ],
+      "answer": "Distillation",
+      "difficulty": "medium",
+      "hint": "The water changes to vapour and then condenses back to liquid."
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Mathematics: Mathematics: A rectangle has length 8 cm and width 5 cm. What is its area?",
+      "options": [
+        "13 cm²",
+        "26 cm²",
+        "40 cm²",
+        "80 cm²"
+      ],
+      "answer": "40 cm²",
+      "difficulty": "easy",
+      "hint": "Multiply the length by the width."
+    }
+  ]
+}
+

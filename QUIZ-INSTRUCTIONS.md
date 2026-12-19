@@ -32,3 +32,4 @@ Use the next scheduled publication to add answer reveal controls in the quiz UI.
 
 The user also requested a lighter weekly workflow on 21 November 2026: focus on original content generation and deployment. Skip optional validation checks and manual UI/link checks that the user can perform, including the separate scoring test run. Run the build needed to produce the pages and handle only failures that block publication. After publishing, confirm deployment completion so the notification does not claim a local build is live. Do not run or publish an edition when merely updating these instructions.
 
+

@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "category": "India",
+      "question": "Which city is home to the Qutb Minar?",
+      "options": [
+        "Mumbai",
+        "Delhi",
+        "Lucknow",
+        "Hyderabad"
+      ],
+      "answer": "Delhi",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "The Gir forest is famous for protecting which big cat?",
+      "options": [
+        "Tiger",
+        "Leopard",
+        "Asiatic lion",
+        "Snow leopard"
+      ],
+      "answer": "Asiatic lion",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Bharatanatyam is a classical dance that developed in which Indian state?",
+      "options": [
+        "Tamil Nadu",
+        "Punjab",
+        "Assam",
+        "Goa"
+      ],
+      "answer": "Tamil Nadu",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "What does the P in India's PSLV rocket stand for?",
+      "options": [
+        "Planetary",
+        "Polar",
+        "Passenger",
+        "Pioneer"
+      ],
+      "answer": "Polar",
+      "difficulty": "hard",
+      "hint": "Think about the kind of orbit this launch vehicle was first designed to reach."
+    },
+    {
+      "category": "India",
+      "question": "Who wrote the Sanskrit play Abhijnanashakuntalam, often called Shakuntala?",
+      "options": [
+        "Tulsidas",
+        "Kalidasa",
+        "Premchand",
+        "Banabhatta"
+      ],
+      "answer": "Kalidasa",
+      "difficulty": "hard",
+      "hint": "The writer was a celebrated classical Sanskrit poet and playwright."
+    },
+    {
+      "category": "India",
+      "question": "P. T. Usha became famous in which sport?",
+      "options": [
+        "Athletics",
+        "Tennis",
+        "Archery",
+        "Swimming"
+      ],
+      "answer": "Athletics",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "The Lakshadweep islands lie in which sea?",
+      "options": [
+        "Bay of Bengal",
+        "Red Sea",
+        "Arabian Sea",
+        "Caspian Sea"
+      ],
+      "answer": "Arabian Sea",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "The instruments at Jaipur's Jantar Mantar were built mainly to study what?",
+      "options": [
+        "Ocean tides",
+        "Plant growth",
+        "Earthquakes",
+        "Positions of heavenly bodies"
+      ],
+      "answer": "Positions of heavenly bodies",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian instrument is played by blowing air through it?",
+      "options": [
+        "Sitar",
+        "Shehnai",
+        "Tabla",
+        "Veena"
+      ],
+      "answer": "Shehnai",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "The ancient Harappan settlement of Lothal is especially known for evidence of what?",
+      "options": [
+        "A dockyard",
+        "A hill fort",
+        "A cave temple",
+        "A marble palace"
+      ],
+      "answer": "A dockyard",
+      "difficulty": "hard",
+      "hint": "Think about a structure that would help boats load and unload goods."
+    },
+    {
+      "category": "India",
+      "question": "Which two main ingredients are fermented to make a traditional dosa batter?",
+      "options": [
+        "Wheat and maize",
+        "Rice and lentils",
+        "Potatoes and peas",
+        "Millet and coconut"
+      ],
+      "answer": "Rice and lentils",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which institution is India's central bank?",
+      "options": [
+        "State Bank of India",
+        "Election Commission",
+        "Reserve Bank of India",
+        "NITI Aayog"
+      ],
+      "answer": "Reserve Bank of India",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Hindi is commonly written in which script?",
+      "options": [
+        "Gurmukhi",
+        "Tamil",
+        "Bengali",
+        "Devanagari"
+      ],
+      "answer": "Devanagari",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "Bahrain's historic pearling trade gathered pearls from which sea creatures?",
+      "options": [
+        "Oysters",
+        "Crabs",
+        "Starfish",
+        "Sea turtles"
+      ],
+      "answer": "Oysters",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "The ancient temple complex of Baalbek is in which country?",
+      "options": [
+        "Oman",
+        "Jordan",
+        "Lebanon",
+        "Qatar"
+      ],
+      "answer": "Lebanon",
+      "difficulty": "hard",
+      "hint": "This country's flag features a cedar tree."
+    },
+    {
+      "category": "Middle East",
+      "question": "Why is it easier to float in the Dead Sea than in most lakes?",
+      "options": [
+        "It has more waves",
+        "Its water is very salty",
+        "It is very deep",
+        "Its water is always warm"
+      ],
+      "answer": "Its water is very salty",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "The giant stone figures called moai are found on Rapa Nui, an island belonging to which country?",
+      "options": [
+        "Peru",
+        "Japan",
+        "Chile",
+        "Greece"
+      ],
+      "answer": "Chile",
+      "difficulty": "hard",
+      "hint": "The island is in the Pacific Ocean, west of South America."
+    },
+    {
+      "category": "Global",
+      "question": "What is the largest living mammal?",
+      "options": [
+        "African elephant",
+        "Blue whale",
+        "Giraffe",
+        "Hippopotamus"
+      ],
+      "answer": "Blue whale",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "The headquarters of the United Nations is in which city?",
+      "options": [
+        "Geneva",
+        "Paris",
+        "London",
+        "New York City"
+      ],
+      "answer": "New York City",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which planet is especially famous for its broad rings of ice and rock?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "answer": "Saturn",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Physics: A student hears an echo 2 seconds after shouting. If sound travels at 340 metres per second, how far away is the wall?",
+      "options": [
+        "170 metres",
+        "340 metres",
+        "680 metres",
+        "1,360 metres"
+      ],
+      "answer": "340 metres",
+      "difficulty": "hard",
+      "hint": "The sound travels to the wall and back, so the total trip is twice the wall's distance."
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Chemistry: Blue litmus paper turns red when dipped in an unknown liquid. What does this tell you about the liquid?",
+      "options": [
+        "It is neutral",
+        "It is a metal",
+        "It is acidic",
+        "It is pure water"
+      ],
+      "answer": "It is acidic",
+      "difficulty": "medium",
+      "hint": "Recall how an acid changes the colour of blue litmus."
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Mathematics: The three angles of a triangle are in the ratio 2 : 3 : 4. What is its largest angle?",
+      "options": [
+        "40°",
+        "60°",
+        "80°",
+        "100°"
+      ],
+      "answer": "80°",
+      "difficulty": "hard",
+      "hint": "All three angles add to 180°. First find the value of one ratio part."
+    }
+  ]
+}
+

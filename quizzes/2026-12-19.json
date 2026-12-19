@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "category": "India",
+      "question": "Which Indian state is home to the Sun Temple at Konark?",
+      "options": [
+        "Odisha",
+        "Gujarat",
+        "Kerala",
+        "Madhya Pradesh"
+      ],
+      "answer": "Odisha",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian scientist is known for pioneering work in radio and plant physiology?",
+      "options": [
+        "Homi Bhabha",
+        "Jagadish Chandra Bose",
+        "Srinivasa Ramanujan",
+        "Vikram Sarabhai"
+      ],
+      "answer": "Jagadish Chandra Bose",
+      "difficulty": "hard",
+      "hint": "His experiments showed that plants respond to stimuli."
+    },
+    {
+      "category": "India",
+      "question": "The Sanchi Stupa is an important historic monument connected with which religion?",
+      "options": [
+        "Jainism",
+        "Buddhism",
+        "Sikhism",
+        "Zoroastrianism"
+      ],
+      "answer": "Buddhism",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which river flows through the city of Kolkata?",
+      "options": [
+        "Yamuna",
+        "Godavari",
+        "Hooghly",
+        "Narmada"
+      ],
+      "answer": "Hooghly",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "In India, which body conducts elections to Parliament and state legislatures?",
+      "options": [
+        "Supreme Court",
+        "Election Commission of India",
+        "Reserve Bank of India",
+        "Union Public Service Commission"
+      ],
+      "answer": "Election Commission of India",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian woman was the first to win an Olympic medal in badminton?",
+      "options": [
+        "Saina Nehwal",
+        "P. V. Sindhu",
+        "Mary Kom",
+        "Sakshi Malik"
+      ],
+      "answer": "Saina Nehwal",
+      "difficulty": "hard",
+      "hint": "She won bronze at the London 2012 Olympics."
+    },
+    {
+      "category": "India",
+      "question": "Which Indian festival celebrates the harvest in Punjab and is marked by bonfires and dancing?",
+      "options": [
+        "Baisakhi",
+        "Lohri",
+        "Onam",
+        "Bihu"
+      ],
+      "answer": "Lohri",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian film tells the story of a young boy who discovers a talent for painting?",
+      "options": [
+        "Taare Zameen Par",
+        "Lagaan",
+        "Swades",
+        "Chak De! India"
+      ],
+      "answer": "Taare Zameen Par",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "The Ajanta caves are especially famous for ancient paintings and sculptures linked to which faith?",
+      "options": [
+        "Buddhism",
+        "Islam",
+        "Christianity",
+        "Zoroastrianism"
+      ],
+      "answer": "Buddhism",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "What is the name of India's lower house of Parliament?",
+      "options": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Vidhan Parishad",
+        "Gram Sabha"
+      ],
+      "answer": "Lok Sabha",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian state is famous for the handwoven Pashmina shawls of Kashmir?",
+      "options": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Jammu and Kashmir",
+        "Sikkim"
+      ],
+      "answer": "Jammu and Kashmir",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which Indian space mission was the country's first mission to Mars?",
+      "options": [
+        "Chandrayaan-1",
+        "Mangalyaan",
+        "Aditya-L1",
+        "Astrosat"
+      ],
+      "answer": "Mangalyaan",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "India",
+      "question": "Which classical music instrument is played by striking a pair of hand drums?",
+      "options": [
+        "Tabla",
+        "Santoor",
+        "Flute",
+        "Shehnai"
+      ],
+      "answer": "Tabla",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "Which country is home to the ancient city of Petra?",
+      "options": [
+        "Jordan",
+        "Bahrain",
+        "Qatar",
+        "Kuwait"
+      ],
+      "answer": "Jordan",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "The Burj Khalifa stands in which city?",
+      "options": [
+        "Abu Dhabi",
+        "Dubai",
+        "Doha",
+        "Muscat"
+      ],
+      "answer": "Dubai",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Middle East",
+      "question": "What is the capital city of Iraq?",
+      "options": [
+        "Amman",
+        "Baghdad",
+        "Beirut",
+        "Riyadh"
+      ],
+      "answer": "Baghdad",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which continent contains the Amazon rainforest?",
+      "options": [
+        "Africa",
+        "South America",
+        "Asia",
+        "Europe"
+      ],
+      "answer": "South America",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which scientist formulated the laws of motion and universal gravitation?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Charles Darwin"
+      ],
+      "answer": "Isaac Newton",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "What is the name of the imaginary line at 0 degrees latitude?",
+      "options": [
+        "Prime Meridian",
+        "Equator",
+        "Tropic of Capricorn",
+        "International Date Line"
+      ],
+      "answer": "Equator",
+      "difficulty": "easy",
+      "hint": ""
+    },
+    {
+      "category": "Global",
+      "question": "Which country gifted the Statue of Liberty to the United States?",
+      "options": [
+        "France",
+        "Canada",
+        "Spain",
+        "Italy"
+      ],
+      "answer": "France",
+      "difficulty": "medium",
+      "hint": ""
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Physics: A toy car travels 12 metres in 3 seconds at a steady speed. What is its speed?",
+      "options": [
+        "3 m/s",
+        "4 m/s",
+        "9 m/s",
+        "36 m/s"
+      ],
+      "answer": "4 m/s",
+      "difficulty": "medium",
+      "hint": "Divide the distance travelled by the time taken."
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Chemistry: A mixture contains iron filings and sand. Which simple method can separate the iron from the sand?",
+      "options": [
+        "Use a magnet",
+        "Boil the mixture",
+        "Filter it through cloth",
+        "Add sugar"
+      ],
+      "answer": "Use a magnet",
+      "difficulty": "easy",
+      "hint": "Iron is attracted to a magnet; sand is not."
+    },
+    {
+      "category": "IIT Bonus",
+      "question": "Mathematics: A square has a perimeter of 36 cm. How long is each side?",
+      "options": [
+        "6 cm",
+        "8 cm",
+        "9 cm",
+        "12 cm"
+      ],
+      "answer": "9 cm",
+      "difficulty": "medium",
+      "hint": "A square has four equal sides, so divide its perimeter by four."
+    }
+  ]
+}
+
